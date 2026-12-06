@@ -1,0 +1,917 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>大连跨年四天四晚 · 2026.12.30 — 2027.01.03</title>
+  <meta name="description" content="2026年12月30日晚至2027年1月3日大连市区跨年行程手册：跨年焰火倒计时、冬日橘子海日落、港东五街大船、网红洗浴躺平与地道海鲜清单。" />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+
+  <!-- ==================== HERO ==================== -->
+  <header class="hero" id="top">
+    <svg class="hero-art" viewBox="0 0 1200 420" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <!-- Subtle firework burst -->
+      <g transform="translate(970, 96)" stroke="#ffd479" stroke-linecap="round" opacity="0.55">
+        <line x1="0" y1="-44" x2="0" y2="-16" stroke-width="2" />
+        <line x1="0" y1="16" x2="0" y2="44" stroke-width="2" />
+        <line x1="-44" y1="0" x2="-16" y2="0" stroke-width="2" />
+        <line x1="16" y1="0" x2="44" y2="0" stroke-width="2" />
+        <line x1="-31" y1="-31" x2="-12" y2="-12" stroke-width="1.6" />
+        <line x1="12" y1="12" x2="31" y2="31" stroke-width="1.6" />
+        <line x1="31" y1="-31" x2="12" y2="-12" stroke-width="1.6" />
+        <line x1="-12" y1="12" x2="-31" y2="31" stroke-width="1.6" />
+        <circle cx="0" cy="0" r="3" fill="#fff3c4" stroke="none" />
+      </g>
+      <g transform="translate(860, 62)" stroke="#f2a65a" stroke-linecap="round" opacity="0.38">
+        <line x1="0" y1="-22" x2="0" y2="-8" stroke-width="1.5" />
+        <line x1="0" y1="8" x2="0" y2="22" stroke-width="1.5" />
+        <line x1="-22" y1="0" x2="-8" y2="0" stroke-width="1.5" />
+        <line x1="8" y1="0" x2="22" y2="0" stroke-width="1.5" />
+        <line x1="-15" y1="-15" x2="-6" y2="-6" stroke-width="1.2" />
+        <line x1="6" y1="6" x2="15" y2="15" stroke-width="1.2" />
+        <line x1="15" y1="-15" x2="6" y2="-6" stroke-width="1.2" />
+        <line x1="-6" y1="6" x2="-15" y2="15" stroke-width="1.2" />
+      </g>
+      <!-- Distant bridge silhouette -->
+      <path d="M0 330 Q300 290 600 326 T1200 315 L1200 420 L0 420 Z" fill="#071320" opacity="0.35" />
+      <path d="M480 322 Q630 278 780 320" fill="none" stroke="rgba(255,212,121,0.22)" stroke-width="2" />
+      <line x1="560" y1="292" x2="560" y2="335" stroke="rgba(255,212,121,0.22)" stroke-width="2" />
+      <line x1="700" y1="292" x2="700" y2="335" stroke="rgba(255,212,121,0.22)" stroke-width="2" />
+    </svg>
+
+    <div class="container">
+      <div class="hero-topbar">
+        <div class="brand-pill">
+          <span class="brand-dot"></span>
+          <span>DALIAN WINTER TRIP · 市区轻松版</span>
+        </div>
+        <div class="hero-actions">
+          <button class="ghost-btn" id="copySummaryBtn" type="button">复制文字版</button>
+          <button class="ghost-btn" onclick="window.print()" type="button">打印 / 存PDF</button>
+        </div>
+      </div>
+
+      <div class="hero-grid">
+        <div>
+          <p class="hero-kicker">2026.12.30 WED NIGHT — 2027.01.03 SUN</p>
+          <h1 class="hero-title">大连跨年<span class="accent">橘子海</span>与热汤之旅</h1>
+          <p class="hero-sub">
+            全程住大连核心城区（地铁2号线沿线），不折腾跨区奔波。白天顺光线追冬日通透海景与巨轮穿街，跨年夜奔赴市区焰火倒计时，元旦睡到自然醒扎进东北洗浴中心彻底回血。
+          </p>
+          <div class="hero-tags">
+            <span class="hero-tag">4晚4天 · 全程市区</span>
+            <span class="hero-tag">跨年焰火 / 光影倒计时</span>
+            <span class="hero-tag">网红洗浴搓澡躺平</span>
+            <span class="hero-tag">海胆水饺 &amp; 活海肠捞饭</span>
+          </div>
+        </div>
+
+        <aside class="countdown-card" aria-label="行程倒计时">
+          <div class="countdown-label">
+            <span id="cdTitle">距离 12月30日晚出发</span>
+            <span id="cdStatus">2026 → 2027</span>
+          </div>
+          <div class="countdown-grid">
+            <div class="cd-box">
+              <div class="cd-num" id="cdDays">--</div>
+              <div class="cd-unit">天</div>
+            </div>
+            <div class="cd-box">
+              <div class="cd-num" id="cdHours">--</div>
+              <div class="cd-unit">时</div>
+            </div>
+            <div class="cd-box">
+              <div class="cd-num" id="cdMins">--</div>
+              <div class="cd-unit">分</div>
+            </div>
+            <div class="cd-box">
+              <div class="cd-num" id="cdSecs">--</div>
+              <div class="cd-unit">秒</div>
+            </div>
+          </div>
+          <div class="hero-meta-list">
+            <div class="hero-meta-item">
+              <strong>推荐大本营</strong>
+              中山广场 / 友好广场 / 港湾广场
+            </div>
+            <div class="hero-meta-item">
+              <strong>市内出行</strong>
+              地铁 1·2 号线 + 网约车
+            </div>
+            <div class="hero-meta-item">
+              <strong>12月底日落</strong>
+              约 16:25 – 16:40（天黑早）
+            </div>
+            <div class="hero-meta-item">
+              <strong>穿衣铁律</strong>
+              防风羽绒 + 帽围手 + 防滑鞋
+            </div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== STICKY TOP NAV ==================== -->
+  <nav class="sticky-nav" aria-label="主导航">
+    <div class="sticky-nav-inner">
+      <a class="nav-pill active" href="#overview">总览与时刻</a>
+      <a class="nav-pill" href="#itinerary">每日行程</a>
+      <a class="nav-pill" href="#fireworks">跨年烟花策略</a>
+      <a class="nav-pill" href="#bathhouse">洗浴中心怎么选</a>
+      <a class="nav-pill" href="#food">必吃美食地图</a>
+      <a class="nav-pill" href="#prep">行前清单与避坑</a>
+    </div>
+  </nav>
+
+  <main class="container">
+
+    <!-- ==================== OVERVIEW ==================== -->
+    <section class="section" id="overview">
+      <div class="section-header">
+        <div>
+          <p class="section-eyebrow">OVERVIEW &amp; RHYTHM</p>
+          <h2 class="section-title">行程核心策略与黄金时间表</h2>
+          <p class="section-desc">冬天的大连胜在人少海清、日落通透，唯一讲究就是顺着阳光和室内暖气走。</p>
+        </div>
+      </div>
+
+      <div class="overview-grid">
+        <div class="overview-card">
+          <div class="ov-icon warm">🏨</div>
+          <h3>住地铁 2 号线核心区</h3>
+          <p>首选<strong>中山广场 / 友好广场 / 港湾广场 / 青泥洼桥</strong>。机场地铁直达，去东港、星海、东关街、老菜馆和洗浴都极近，且避开海边大风冷风口。</p>
+        </div>
+        <div class="overview-card">
+          <div class="ov-icon">🎆</div>
+          <h3>市区跨年不折腾</h3>
+          <p>放弃 70km 外的普兰店（末班车早回不来），锁定<strong>东关街冷焰火 / 梭鱼湾海岸派对 / 星海东港全城倒计时</strong>，12月中旬按最终官宣三选一。</p>
+        </div>
+        <div class="overview-card">
+          <div class="ov-icon warm">♨️</div>
+          <h3>元旦洗浴彻底回血</h3>
+          <p>跨年夜熬到凌晨，1月1日睡到自然醒看大船后，下午直接扎进<strong>漫·汤泉 / 青水瓦台 / 蔷萝花潭</strong>泡澡、搓澡、炫水果、躺平。</p>
+        </div>
+        <div class="overview-card">
+          <div class="ov-icon">🌊</div>
+          <h3>拒绝跨区走回头路</h3>
+          <p>31号走西线+南线滨海日落，1号东港+洗浴，2号百年老城+温暖室内馆，3号烟火菜市买干货，每天动线丝滑。</p>
+        </div>
+      </div>
+
+      <div class="clock-strip">
+        <div class="clock-strip-title">
+          <h3>大连 12 月底关键时间窗口（卡准不扑空）</h3>
+          <span>所有海边户外拍照务必排在 16:30 之前</span>
+        </div>
+        <div class="clock-slots">
+          <div class="clock-slot">
+            <div class="time">10:50 – 11:00</div>
+            <div class="label">港东五街 · 上午场大船</div>
+            <div class="hint">提前 15–20 分钟占高处机位，光线最通透，仅经过 30–40 秒</div>
+          </div>
+          <div class="clock-slot">
+            <div class="time">16:10 – 16:50</div>
+            <div class="label">冬日橘子海日落 &amp; 下午船</div>
+            <div class="hint">12月底约 16:30 日落，渔人码头/莲花山蹲落日后立即转室内</div>
+          </div>
+          <div class="clock-slot">
+            <div class="time">19:30 / 20:30</div>
+            <div class="label">跨海大桥 &amp; 东港灯光秀</div>
+            <div class="hint">冬令时：周日至周四 19:30 一场；周五六及节假日 19:30、20:30 两场</div>
+          </div>
+          <div class="clock-slot">
+            <div class="time">23:58 – 00:00</div>
+            <div class="label">12.31 跨年零点倒计时</div>
+            <div class="hint">星海/东港楼宇光影倒计时，东关街/梭鱼湾零点焰火与派对</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== ITINERARY ==================== -->
+    <section class="section" id="itinerary">
+      <div class="section-header">
+        <div>
+          <p class="section-eyebrow">DAY BY DAY</p>
+          <h2 class="section-title">五日逐日行程（12.30 晚 — 1.03）</h2>
+          <p class="section-desc">点击日期切换单日视图，或展开全部日程；每站均可一键跳转高德地图。</p>
+        </div>
+        <div class="day-view-toggle" role="group" aria-label="视图切换">
+          <button type="button" class="active" data-view="single">单日卡片</button>
+          <button type="button" data-view="all">展开全部</button>
+        </div>
+      </div>
+
+      <div class="day-tabs" id="dayTabs" role="tablist">
+        <button class="day-tab active" data-day="day0" type="button" role="tab">
+          <span class="d-date">12/30 周三晚</span>
+          <span class="d-name">抵达 · 夜宵开局</span>
+        </button>
+        <button class="day-tab" data-day="day1" type="button" role="tab">
+          <span class="d-date">12/31 周四</span>
+          <span class="d-name">滨海日落 · 跨年</span>
+        </button>
+        <button class="day-tab" data-day="day2" type="button" role="tab">
+          <span class="d-date">01/01 周五</span>
+          <span class="d-name">大船 · 洗浴躺平</span>
+        </button>
+        <button class="day-tab" data-day="day3" type="button" role="tab">
+          <span class="d-date">01/02 周六</span>
+          <span class="d-name">老城电车 · 室内馆</span>
+        </button>
+        <button class="day-tab" data-day="day4" type="button" role="tab">
+          <span class="d-date">01/03 周日</span>
+          <span class="d-name">买干货 · 返程</span>
+        </button>
+      </div>
+
+      <!-- DAY 0 -->
+      <article class="day-panel" data-day="day0">
+        <div class="day-banner">
+          <div>
+            <span class="day-badge sea">DAY 0 · 2026年12月30日（周三晚）</span>
+            <h3 class="day-heading">落地入住 · 热乎海鲜烧烤开启假期</h3>
+            <p class="day-summary">轻松安顿、驱散寒意，早点睡觉为明天跨年夜攒足体力。</p>
+          </div>
+          <div class="day-route-tag">
+            <strong>动线范围</strong>
+            机场 / 高铁站 → 地铁 2 号线入住 → 延安路 / 市中心夜宵
+          </div>
+        </div>
+
+        <div class="timeline">
+          <div class="tl-item">
+            <span class="tl-dot"></span>
+            <div class="tl-head">
+              <span class="tl-time">晚间抵达</span>
+              <h4 class="tl-title">地铁直达市区办理入住</h4>
+              <span class="tl-chip">中山 / 友好 / 港湾广场</span>
+            </div>
+            <p class="tl-body">
+              周水子机场出站直接坐<strong>地铁 2 号线</strong>进市中心最稳妥（拒绝出站口拉客黑车）；大连站就在市中心，大连北站乘地铁 1/2 号线直达。放下行李换上防风外套出门觅食。
+            </p>
+            <div class="tl-actions">
+              <a class="map-btn" href="https://uri.amap.com/search?keyword=大连中山广场&city=大连" target="_blank" rel="noopener">高德查中山广场</a>
+            </div>
+          </div>
+
+          <div class="tl-item">
+            <span class="tl-dot highlight"></span>
+            <div class="tl-head">
+              <span class="tl-time">夜宵 / 晚餐</span>
+              <h4 class="tl-title">大连第一顿：炭火海鲜烧烤 + 活海肠捞饭</h4>
+              <span class="tl-chip">延安路 / 市区</span>
+            </div>
+            <p class="tl-body">
+              二选一：想去老牌市井烟火排档选<strong>正黄旗海鲜烧烤大排档（延安路总店）</strong>，必点厚皮活海肠捞饭、炭烤海胆；想吃海鲜烧烤+现酿鲜啤大场面选<strong>金碧辉煌海鲜烧烤啤酒厂</strong>（营业到深夜，大油边+海鲜麻辣烫很绝）。
+            </p>
+            <div class="tl-actions">
+              <a class="map-btn" href="https://uri.amap.com/search?keyword=正黄旗海鲜烧烤大排档延安路&city=大连" target="_blank" rel="noopener">导航：正黄旗</a>
+              <a class="map-btn" href="https://uri.amap.com/search?keyword=金碧辉煌海鲜烧烤啤酒厂&city=大连" target="_blank" rel="noopener">导航：金碧辉煌</a>
+            </div>
+            <div class="tip-callout sea">
+              <strong>晚班机省钱彩蛋：</strong>如果 23:00 以后才落地周水子机场，也可以第一晚先不住酒店，直接拉行李打车去 24 小时营业的<strong>蔷萝花潭</strong>（离机场很近）或<strong>漫·汤泉</strong>泡澡过夜，顺便省一晚房费。
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- DAY 1 -->
+      <article class="day-panel hidden" data-day="day1">
+        <div class="day-banner">
+          <div>
+            <span class="day-badge">DAY 1 · 2026年12月31日（周四 · 跨年夜）</span>
+            <h3 class="day-heading">经典滨海橘子海日落 + 跨年焰火倒计时</h3>
+            <p class="day-summary">精力最好的一天，走大连最出片的西线+南线海岸，卡死 16:30 日落，晚间奔赴跨年主场。</p>
+          </div>
+          <div class="day-route-tag">
+            <strong>动线范围</strong>
+            星海广场 → 银沙滩/莲花山 → 滨海路 → 菱角湾 → 渔人码头 → 跨年主场
+          </div>
+        </div>
+
+        <div class="timeline">
+          <div class="tl-item">
+            <span class="tl-dot"></span>
+            <div class="tl-head">
+              <span class="tl-time">10:00 – 12:30</span>
+              <h4 class="tl-title">星海广场喂海鸥 + 跨海大桥最佳机位</h4>
+              <span class="tl-chip">冬海通透大片</span>
+            </div>
+            <p class="tl-body">
+              上午阳光清透，去<strong>星海广场</strong>海边喂海鸥、远眺星海湾跨海大桥全景。随后打车去<strong>银沙滩公园</strong>或<strong>莲花山观景台 / 森林动物园南门观景点</strong>，拍“山海+跨海大桥 S 弯”经典明信片视角。
+            </p>
+            <div class="tl-actions">
+              <a class="map-btn" href="https://uri.amap.com/search?keyword=大连星海广场&city=大连" target="_blank" rel="noopener">导航：星海广场</a>
+              <a class="map-btn" href="https://uri.amap.com/search?keyword=大连银沙滩公园&city=大连" target="_blank" rel="noopener">导航：银沙滩</a>
+              <a class="map-btn" href="https://uri.amap.com/search?keyword=大连莲花山观景台&city=大连" target="_blank" rel="noopener">导航：莲花山</a>
+            </div>
+          </div>
+
+          <div class="tl-item">
+            <span class="tl-dot"></span>
+            <div class="tl-head">
+              <span class="tl-time">12:30 – 14:00</span>
+              <h4 class="tl-title">午餐：喜鼎海胆水饺（星海广场店）</h4>
+              <span class="tl-chip">暖身补能量</span>
+            </div>
+            <p class="tl-body">
+              星海广场附近进屋吹暖气吃大连天花板级<strong>海胆水饺</strong>（现开马粪海胆爆汁清甜无腥）+ 一碗热乎的<strong>鲜虾粥</strong>，顺便给手机充电。
+            </p>
+            <div class="tl-actions">
+              <a class="map-btn" href="https://uri.amap.com/search?keyword=喜鼎海胆水饺星海广场店&city=大连" target="_blank" rel="noopener">导航：喜鼎星海店</a>
+            </div>
+          </div>
+
+          <div class="tl-item">
+            <span class="tl-dot highlight"></span>
+            <div class="tl-head">
+              <span class="tl-time">14:30 – 16:45</span>
+              <h4 class="tl-title">滨海路 → 菱角湾 → 渔人码头蹲冬日橘子海日落</h4>
+              <span class="tl-chip">16:30 日落黄金点</span>
+            </div>
+            <p class="tl-body">
+              沿滨海路一路向东打车/走一小段木栈道：先到<strong>菱角湾</strong>隔海拍彩色房子全景（宛如意大利五渔村），再转到对岸的<strong>渔人码头</strong>看停泊渔船、灯塔和归巢海鸥。<strong>16:20–16:40</strong> 守一场冬日粉橘色日落，冷了立刻钻进海边咖啡馆（如猫的天空之城）喝热饮。
+            </p>
+            <div class="tl-actions">
+              <a class="map-btn" href="https://uri.amap.com/search?keyword=大连菱角湾&city=大连" target="_blank" rel="noopener">导航：菱角湾</a>
+              <a class="map-btn" href="https://uri.amap.com/search?keyword=大连渔人码头&city=大连" target="_blank" rel="noopener">导航：渔人码头</a>
+            </div>
+          </div>
+
+          <div class="tl-item">
+            <span class="tl-dot"></span>
+            <div class="tl-head">
+              <span class="tl-time">17:30 – 19:30</span>
+              <h4 class="tl-title">跨年正餐：海鲜大餐吃饱再迎夜风</h4>
+              <span class="tl-chip">品海楼 / 老菜馆</span>
+            </div>
+            <p class="tl-body">
+              就近在<strong>品海楼（渔人码头店）</strong>吃砂锅海肠捞饭看海港夜色；或回市区吃老字号<strong>天天渔港（延安路创始店）</strong> / 平价必吃榜<strong>日月昇渔家菜</strong>（三鲜焖子、家焖杂拌鱼、鲍鱼红烧肉）。户外跨年极耗热量，这顿一定吃踏实！
+            </p>
+            <div class="tl-actions">
+              <a class="map-btn" href="https://uri.amap.com/search?keyword=品海楼老虎滩渔人码头店&city=大连" target="_blank" rel="noopener">导航：品海楼</a>
+              <a class="map-btn" href="https://uri.amap.com/search?keyword=天天渔港延安路&city=大连" target="_blank" rel="noopener">导航：天天渔港</a>
+            </div>
+          </div>
+
+          <div class="tl-item">
+            <span class="tl-dot highlight"></span>
+            <div class="tl-head">
+              <span class="tl-time">20:30 – 00:30</span>
+              <h4 class="tl-title">跨年夜高潮：奔赴市区焰火 / 光影倒计时</h4>
+              <span class="tl-chip">三选一不赶场</span>
+            </div>
+            <p class="tl-body">
+              根据 12 月中旬官方最终公告，在下方<strong>「跨年烟花策略」</strong>中锁定一个主战场（首选<strong>东关街零点冷焰火瀑布</strong>或<strong>梭鱼湾海岸焰火雪地派对</strong>，喜欢城市大场面选<strong>星海广场 / 东港楼宇倒计时</strong>）。
+            </p>
+            <div class="tl-actions">
+              <a class="map-btn" href="https://uri.amap.com/search?keyword=大连东关街历史文化街区&city=大连" target="_blank" rel="noopener">导航：东关街</a>
+              <a class="map-btn" href="https://uri.amap.com/search?keyword=大连梭鱼湾足球场&city=大连" target="_blank" rel="noopener">导航：梭鱼湾</a>
+            </div>
+            <div class="tip-callout">
+              <strong>跨年夜保命提醒：</strong>① 手机背面贴一片暖宝宝防止低温突然关机；② 只选一个主场别来回转场；③ 散场尽量优先乘地铁，或步行离开核心拥堵区 10 分钟再打车。
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- DAY 2 -->
+      <article class="day-panel hidden" data-day="day2">
+        <div class="day-banner">
+          <div>
+            <span class="day-badge">DAY 2 · 2027年1月1日（周五 · 元旦）</span>
+            <h3 class="day-heading">自然醒 + 港东五街巨轮 + 灵魂洗浴中心躺平</h3>
+            <p class="day-summary">元旦拒绝特种兵！用一场震撼的巨轮穿街和半天暖烘烘的东北洗浴彻底回血。</p>
+          </div>
+          <div class="day-route-tag">
+            <strong>动线范围</strong>
+            港东五街 → 东港 / 威尼斯水城 → 漫·汤泉 / 青水瓦台
+          </div>
+        </div>
+
+        <div class="timeline">
+          <div class="tl-item">
+            <span class="tl-dot highlight"></span>
+            <div class="tl-head">
+              <span class="tl-time">10:35 – 11:10</span>
+              <h4 class="tl-title">港东五街：巨轮穿过街道尽头名场面</h4>
+              <span class="tl-chip">10:50–11:00 船期</span>
+            </div>
+            <p class="tl-body">
+              睡到 9:30 起床，地铁 2 号线或打车到<strong>港东五街南段与华乐街交会处</strong>，提前 15 分钟占好高处机位。客滚船约 <strong>10:50–11:00</strong> 通过，画面仅持续 30–40 秒，提前把手机切到长焦连拍或录像！
+            </p>
+            <div class="tl-actions">
+              <a class="map-btn" href="https://uri.amap.com/search?keyword=大连港东五街&city=大连" target="_blank" rel="noopener">导航：港东五街</a>
+            </div>
+            <div class="tip-callout sea">
+              <strong>懒觉备选：</strong>如果跨年夜玩太晚起不来，可彻底睡到中午，改去蹲 <strong>16:10–16:50 下午场大船</strong>（但上午顺光海水更蓝，更推荐早场）。
+            </div>
+          </div>
+
+          <div class="tl-item">
+            <span class="tl-dot"></span>
+            <div class="tl-head">
+              <span class="tl-time">11:30 – 14:30</span>
+              <h4 class="tl-title">东港商务区 &amp; 东方水城漫步 + 午餐</h4>
+              <span class="tl-chip">欧式冬景拍照</span>
+            </div>
+            <p class="tl-body">
+              步行逛<strong>东方水城（威尼斯水城）</strong>拍欧式城堡与晴空/冬雪（注：冬季运河结冰或抽干，贡多拉游船停运，纯拍照逛 40 分钟即可）。中午在东港吃海景日料/韩料，或打卡拥有 270° 海景落地窗的<strong>喜鼎（东港店）</strong>。
+            </p>
+            <div class="tl-actions">
+              <a class="map-btn" href="https://uri.amap.com/search?keyword=大连东方水城&city=大连" target="_blank" rel="noopener">导航：东方水城</a>
+              <a class="map-btn" href="https://uri.amap.com/search?keyword=喜鼎海胆水饺东港店&city=大连" target="_blank" rel="noopener">导航：喜鼎东港店</a>
+            </div>
+          </div>
+
+          <div class="tl-item">
+            <span class="tl-dot highlight"></span>
+            <div class="tl-head">
+              <span class="tl-time">15:00 – 深夜</span>
+              <h4 class="tl-title">重头戏：扎进东北洗浴中心彻底躺平！</h4>
+              <span class="tl-chip">泡汤 + 搓澡 + 水果自由</span>
+            </div>
+            <p class="tl-body">
+              从东港打车 5 分钟直达<strong>漫·汤泉（长江东路）</strong>（或选东关街旁法式轻奢<strong>青水瓦台</strong>、西山湖室外瀑布真温泉<strong>蔷萝花潭</strong>）。标准流程：<strong>热汤泡透逼出寒气 → 东北灵魂搓澡（可加奶搓/泥宝搓）→ 换汗蒸服炫车厘子/哈根达斯 → 汗蒸、打 PS5、看电影、躺平放空</strong>！
+            </p>
+            <div class="tl-actions">
+              <a class="map-btn" href="https://uri.amap.com/search?keyword=大连漫汤泉长江东路&city=大连" target="_blank" rel="noopener">导航：漫·汤泉</a>
+              <a class="map-btn" href="https://uri.amap.com/search?keyword=大连青水瓦台汤泉&city=大连" target="_blank" rel="noopener">导航：青水瓦台</a>
+              <a class="map-btn" href="https://uri.amap.com/search?keyword=大连蔷萝花潭温泉&city=大连" target="_blank" rel="noopener">导航：蔷萝花潭</a>
+            </div>
+            <div class="tip-callout">
+              <strong>元旦防排队技巧：</strong>下午 3 点错峰进场，换好衣服第一件事先去搓澡区拿号；提前在线上团购“门票+搓澡”套餐更划算；去蔷萝花潭泡室外池记得自备泳衣。
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- DAY 3 -->
+      <article class="day-panel hidden" data-day="day3">
+        <div class="day-banner">
+          <div>
+            <span class="day-badge sea">DAY 3 · 2027年1月2日（周六）</span>
+            <h3 class="day-heading">百年老城复古漫游 OR 远郊山海二选一</h3>
+            <p class="day-summary">洗完澡满血复活！默认推荐不赶路的「市区复古+温暖室内馆」，精力旺盛也可切远郊版。</p>
+          </div>
+          <div class="day-route-tag">
+            <strong>动线范围</strong>
+            中山广场 → 201电车 → 东关街 → 室内馆 → 跨海大桥夜景
+          </div>
+        </div>
+
+        <div class="sub-switch" id="day3Switch">
+          <button type="button" class="active" data-sub="planA">方案 A：市区文艺 + 室内避寒（推荐）</button>
+          <button type="button" data-sub="planB">方案 B：远郊深度一日（旅顺 / 金石滩 / 滑雪）</button>
+        </div>
+
+        <div class="sub-plan" data-sub="planA">
+          <div class="timeline">
+            <div class="tl-item">
+              <span class="tl-dot"></span>
+              <div class="tl-head">
+                <span class="tl-time">10:00 – 12:00</span>
+                <h4 class="tl-title">中山广场老建筑 + 201 路百年有轨电车</h4>
+                <span class="tl-chip">电影复古感</span>
+              </div>
+              <p class="tl-body">
+                绕<strong>中山广场</strong>看一圈百年欧式/哥特/日式建筑群、喂鸽子；接着去坐一段木质老式<strong>201 路有轨电车</strong>，哐当哐当穿过老城区拍复古大片（老式车厢无暖风，坐 3–5 站体验即可别冻着）。
+              </p>
+              <div class="tl-actions">
+                <a class="map-btn" href="https://uri.amap.com/search?keyword=大连中山广场&city=大连" target="_blank" rel="noopener">导航：中山广场</a>
+                <a class="map-btn" href="https://uri.amap.com/search?keyword=大连201路电车世纪街站&city=大连" target="_blank" rel="noopener">导航：201电车站</a>
+              </div>
+            </div>
+
+            <div class="tl-item">
+              <span class="tl-dot"></span>
+              <div class="tl-head">
+                <span class="tl-time">12:00 – 14:00</span>
+                <h4 class="tl-title">白日东关街慢逛 + 本地口碑社区老菜</h4>
+                <span class="tl-chip">老街烟火</span>
+              </div>
+              <p class="tl-body">
+                白天阳光下的<strong>东关街历史文化街区</strong>和跨年夜完全是两种味道，喝杯热咖啡逛文创老建筑。午餐选本地人扎堆的社区老店：<strong>日月昇渔家菜</strong> / <strong>旅大印象</strong> / <strong>日月明小渔村</strong>，把三鲜焖子、锅包肉、家常海鲜补齐。
+              </p>
+              <div class="tl-actions">
+                <a class="map-btn" href="https://uri.amap.com/search?keyword=日月昇渔家菜大连&city=大连" target="_blank" rel="noopener">导航：日月昇</a>
+                <a class="map-btn" href="https://uri.amap.com/search?keyword=旅大印象大连&city=大连" target="_blank" rel="noopener">导航：旅大印象</a>
+              </div>
+            </div>
+
+            <div class="tl-item">
+              <span class="tl-dot highlight"></span>
+              <div class="tl-head">
+                <span class="tl-time">14:30 – 17:30</span>
+                <h4 class="tl-title">温暖室内场馆三选一</h4>
+                <span class="tl-chip">避寒又出片</span>
+              </div>
+              <p class="tl-body">
+                ① 喜欢海洋动物与表演：<strong>圣亚海洋世界</strong> 或 <strong>老虎滩海洋公园</strong>（极地馆企鹅白鲸超治愈）；<br />
+                ② 免费高颜值宝藏馆：<strong>大连自然博物馆</strong>（巨型黑露脊鲸标本+直面黑石礁大海的落地窗，<strong>务必提前预约</strong>）；<br />
+                ③ 小众潮玩街区：<strong>冰山慧谷·熊洞街</strong>（旧工厂改造赛博蒸汽朋克室内街区，有巨型机械熊北北）。
+              </p>
+              <div class="tl-actions">
+                <a class="map-btn" href="https://uri.amap.com/search?keyword=大连圣亚海洋世界&city=大连" target="_blank" rel="noopener">导航：圣亚海洋世界</a>
+                <a class="map-btn" href="https://uri.amap.com/search?keyword=大连自然博物馆&city=大连" target="_blank" rel="noopener">导航：自然博物馆</a>
+                <a class="map-btn" href="https://uri.amap.com/search?keyword=大连熊洞街&city=大连" target="_blank" rel="noopener">导航：熊洞街</a>
+              </div>
+            </div>
+
+            <div class="tl-item">
+              <span class="tl-dot"></span>
+              <div class="tl-head">
+                <span class="tl-time">19:30 / 20:30</span>
+                <h4 class="tl-title">跨海大桥周六双场灯光秀 + 日韩烤肉大餐</h4>
+                <span class="tl-chip">周六连开两场</span>
+              </div>
+              <p class="tl-body">
+                周六晚星海湾跨海大桥与东港灯光秀在 <strong>19:30、20:30</strong> 各演一场，若 31 号没看够可补打卡！晚餐强烈推荐尝尝大连的<strong>正宗韩式烤肉或高性价比日料</strong>（大连日韩料理水平全国第一梯队）。
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="sub-plan hidden" data-sub="planB">
+          <div class="timeline">
+            <div class="tl-item">
+              <span class="tl-dot"></span>
+              <div class="tl-head">
+                <span class="tl-time">选项 1 · 车程约1h</span>
+                <h4 class="tl-title">旅顺半日/一日：太阳沟 + 旅顺博物馆 + 白玉山</h4>
+                <span class="tl-chip">静谧历史感</span>
+              </div>
+              <p class="tl-body">
+                坐地铁 12 号线或包车/自驾前往旅顺，看冬日极安静的太阳沟百年老建筑与博物馆，登白玉山俯瞰旅顺军港老虎尾。
+              </p>
+              <div class="tl-actions">
+                <a class="map-btn" href="https://uri.amap.com/search?keyword=旅顺博物馆&city=大连" target="_blank" rel="noopener">导航：旅顺博物馆</a>
+              </div>
+            </div>
+            <div class="tl-item">
+              <span class="tl-dot"></span>
+              <div class="tl-head">
+                <span class="tl-time">选项 2 · 轻轨3号线</span>
+                <h4 class="tl-title">金石滩地质公园 + 海边温泉</h4>
+                <span class="tl-chip">礁石奇观</span>
+              </div>
+              <p class="tl-body">
+                看恐龙探海等奇特海蚀礁石与通透冬海，顺路泡鲁能/唐风等海边真温泉。（再次提醒：发现王国冬季闭园，不要扑空！）
+              </p>
+              <div class="tl-actions">
+                <a class="map-btn" href="https://uri.amap.com/search?keyword=大连金石滩地质公园&city=大连" target="_blank" rel="noopener">导航：金石滩</a>
+              </div>
+            </div>
+            <div class="tl-item">
+              <span class="tl-dot"></span>
+              <div class="tl-head">
+                <span class="tl-time">选项 3 · 冰雪体验</span>
+                <h4 class="tl-title">铭湖 / 安波滑雪 + 冒雪泡真温泉</h4>
+                <span class="tl-chip">冰火两重天</span>
+              </div>
+              <p class="tl-body">
+                如果特别想滑雪，可报往返直通车或租车一日往返铭湖国际温泉滑雪场（距市区约 1–1.5 小时）。
+              </p>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- DAY 4 -->
+      <article class="day-panel hidden" data-day="day4">
+        <div class="day-banner">
+          <div>
+            <span class="day-badge sea">DAY 4 · 2027年1月3日（周日 · 返程）</span>
+            <h3 class="day-heading">烟火市场买伴手礼 · 悠闲返程</h3>
+            <p class="day-summary">把最后一个上午留给本地人菜市场与心心念念的收官一餐。</p>
+          </div>
+          <div class="day-route-tag">
+            <strong>动线范围</strong>
+            退房寄存行李 → 玉华 / 长兴市场 → 收官午餐 → 机场 / 火车站
+          </div>
+        </div>
+
+        <div class="timeline">
+          <div class="tl-item">
+            <span class="tl-dot"></span>
+            <div class="tl-head">
+              <span class="tl-time">10:00 – 12:00</span>
+              <h4 class="tl-title">本地海鲜干货扫货（不买景区刺客）</h4>
+              <span class="tl-chip">玉华 / 长兴市场</span>
+            </div>
+            <p class="tl-body">
+              退房寄存行李后，去本地人常逛的<strong>玉华市场</strong>或<strong>长兴市场</strong>周边感受早市烟火，入手烤鱼片、手撕鱿鱼丝、调味海苔、即食海参等干货。想带鲜活海鲜回家的，可请摊主现场加冰打包或直接顺丰冷链寄回。
+            </p>
+            <div class="tl-actions">
+              <a class="map-btn" href="https://uri.amap.com/search?keyword=大连玉华市场&city=大连" target="_blank" rel="noopener">导航：玉华市场</a>
+            </div>
+          </div>
+
+          <div class="tl-item">
+            <span class="tl-dot highlight"></span>
+            <div class="tl-head">
+              <span class="tl-time">12:00 – 返程</span>
+              <h4 class="tl-title">收官美食 &amp; 轻松赴机场 / 高铁站</h4>
+              <span class="tl-chip">完美收尾</span>
+            </div>
+            <p class="tl-body">
+              补打卡没吃到的海胆水饺、海肠捞饭，或者来一碗热腾腾的<strong>海鲜焖子 / 海鲜打卤面 / 熏拌鸡架</strong>。按返程时间提前出发去周水子机场或大连站/大连北站。
+            </p>
+            <div class="tip-callout sea">
+              <strong>晚班机隐藏玩法：</strong>如果是 1 月 3 日晚班机且前几天没去成<strong>蔷萝花潭</strong>，可以把洗浴移到返程这天下午，它离周水子机场很近，洗得香喷喷直接去登机！
+            </div>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- ==================== FIREWORKS ==================== -->
+    <section class="section" id="fireworks">
+      <div class="section-header">
+        <div>
+          <p class="section-eyebrow">NEW YEAR'S EVE STRATEGY</p>
+          <h2 class="section-title">2027 跨年烟花 / 焰火三选一策略</h2>
+          <p class="section-desc">大连核心城区禁放个人烟花、发现王国冬季闭园，市区看焰火与倒计时认准这 3 个官方高能主场。</p>
+        </div>
+      </div>
+
+      <div class="card-grid-3">
+        <div class="feature-card featured">
+          <div>
+            <span class="ribbon">市区首选 · 强仪式感</span>
+            <h3>东关街历史文化街区</h3>
+            <div class="feature-meta">西岗区核心 · 地铁直达 · 零点氛围拉满</div>
+            <ul class="feature-list">
+              <li>大连最火潮流百年老街，跨年夜通常有音乐节、魔术大秀与沉浸演出</li>
+              <li>往年零点安排<strong>冷焰火瀑布 / 火树银花</strong>，不用跑远郊也能看到震撼焰火</li>
+              <li>紧邻青水瓦台与市中心酒店，散场吃夜宵、回酒店最省心</li>
+            </ul>
+          </div>
+          <a class="map-btn" href="https://uri.amap.com/search?keyword=大连东关街历史文化街区&city=大连" target="_blank" rel="noopener">高德查看位置</a>
+        </div>
+
+        <div class="feature-card">
+          <div>
+            <span class="ribbon sea">年轻潮玩 · 冰雪派对</span>
+            <h3>梭鱼湾滨海片区</h3>
+            <div class="feature-meta">梭鱼湾足球场 / 杉杉奥莱 / 快乐雪世界</div>
+            <ul class="feature-list">
+              <li>近年“冬日童话”热门跨年分会场，主打年轻活力与海滨冰雪氛围</li>
+              <li>包含足球场巨型楼体灯光秀、雪地音乐节、千人雪地蹦迪、海岸焰火街区与篝火</li>
+              <li>建议地铁 5 号线往返，提前穿到最厚防海风</li>
+            </ul>
+          </div>
+          <a class="map-btn" href="https://uri.amap.com/search?keyword=大连梭鱼湾足球场&city=大连" target="_blank" rel="noopener">高德查看位置</a>
+        </div>
+
+        <div class="feature-card">
+          <div>
+            <span class="ribbon muted">地标大片 · 全城倒计时</span>
+            <h3>星海广场 / 东港商务区</h3>
+            <div class="feature-meta">中山路沿线百栋楼宇联动光影</div>
+            <ul class="feature-list">
+              <li>无传统高空火药烟花，主打<strong>“光影童话”全城楼体灯光秀</strong>与裸眼 3D</li>
+              <li>19:30 起整点穿插演绎，<strong>23:58–00:00</strong> 全城巨屏倒计时仪式感极强</li>
+              <li>适合喜欢都市繁华夜景、万人齐喊 3-2-1 氛围的同伴</li>
+            </ul>
+          </div>
+          <a class="map-btn" href="https://uri.amap.com/search?keyword=大连星海广场&city=大连" target="_blank" rel="noopener">高德查看位置</a>
+        </div>
+      </div>
+
+      <div class="alert-banner">
+        <strong>12 月中旬关键动作：</strong>关注公众号「大连本地宝」及各区文旅官微，确认 2026 年 12 月 31 日晚最终报批的焰火/冷焰火时刻表后直接锁定其中 1 处（已排除 70km 外的普兰店莲之湾，因往年 19:30 放完后高铁/13号线末班车已收车，往返太折腾）。
+      </div>
+    </section>
+
+    <!-- ==================== BATHHOUSE ==================== -->
+    <section class="section" id="bathhouse">
+      <div class="section-header">
+        <div>
+          <p class="section-eyebrow">NORTHEAST BATHHOUSE GUIDE</p>
+          <h2 class="section-title">大连洗浴中心三强对比（按风格任选）</h2>
+          <p class="section-desc">冬天吹完海风钻进热汤搓个澡再炫车厘子，才是大连冬季旅行的灵魂。</p>
+        </div>
+      </div>
+
+      <div class="card-grid-3">
+        <div class="feature-card featured">
+          <div>
+            <span class="ribbon">最顺路 · 吃喝玩乐天花板</span>
+            <h3>漫·汤泉</h3>
+            <div class="feature-meta">中山区长江东路 · 近港湾广场/东港 · 人均 ¥200+</div>
+            <ul class="feature-list">
+              <li>距离港东五街与东港仅 5 分钟车程，1 月 1 日无缝衔接</li>
+              <li>主打<strong>车厘子等高档水果 &amp; 哈根达斯不限量</strong>，明档海胆水饺、烤鳗鱼在线</li>
+              <li>配备 PS5 游戏区、露营风休息厅、70℃ 陶制汗蒸，楼上有私汤客房</li>
+            </ul>
+          </div>
+          <a class="map-btn" href="https://uri.amap.com/search?keyword=大连漫汤泉长江东路&city=大连" target="_blank" rel="noopener">导航去漫·汤泉</a>
+        </div>
+
+        <div class="feature-card">
+          <div>
+            <span class="ribbon sea">颜值高 · 法式轻奢安静</span>
+            <h3>青水瓦台汤泉</h3>
+            <div class="feature-meta">西岗区新开路 18 号 · 紧邻东关街 · 中高档</div>
+            <ul class="feature-list">
+              <li>六层法式奶油风独栋建筑，环境清雅不吵闹，极适合拍照出片</li>
+              <li>特色助浴口碑极佳：<strong>奶搓、泥宝搓、青瓜护理、古法采耳与精油 SPA</strong></li>
+              <li>楼上配套带独立私汤的酒店客房，逛完东关街步行即达</li>
+            </ul>
+          </div>
+          <a class="map-btn" href="https://uri.amap.com/search?keyword=大连青水瓦台汤泉&city=大连" target="_blank" rel="noopener">导航去青水瓦台</a>
+        </div>
+
+        <div class="feature-card">
+          <div>
+            <span class="ribbon muted">高性价比 · 室外瀑布真温泉</span>
+            <h3>蔷萝花潭·温泉度假洗浴</h3>
+            <div class="feature-meta">甘井子区西山湖 · 近周水子机场 · 门票几十到百元</div>
+            <ul class="feature-list">
+              <li>拥有下沉式岩洞与深坑瀑布<strong>室外真温泉泡池</strong>，傍晚亮灯氛围拉满</li>
+              <li>24 小时营业支持免费太空舱过夜，性价比极高</li>
+              <li><strong>注意：</strong>距市中心稍远但离机场很近，适合落地晚/晚班机当天去，泡室外池<strong>须自备泳衣</strong></li>
+            </ul>
+          </div>
+          <a class="map-btn" href="https://uri.amap.com/search?keyword=大连蔷萝花潭温泉度假洗浴&city=大连" target="_blank" rel="noopener">导航去蔷萝花潭</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== FOOD ==================== -->
+    <section class="section" id="food">
+      <div class="section-header">
+        <div>
+          <p class="section-eyebrow">FOOD RADAR</p>
+          <h2 class="section-title">大连必吃美食雷达（一键导航）</h2>
+          <p class="section-desc">覆盖海胆水饺、活海肠捞饭、地道老菜与深夜炭火烧烤，按品类筛选查看。</p>
+        </div>
+      </div>
+
+      <div class="food-filters" id="foodFilters">
+        <button class="filter-chip active" data-cat="all" type="button">全部推荐 (6)</button>
+        <button class="filter-chip" data-cat="signature" type="button">海胆 &amp; 海肠招牌</button>
+        <button class="filter-chip" data-cat="classic" type="button">地道大连老菜</button>
+        <button class="filter-chip" data-cat="bbq" type="button">海鲜烧烤夜宵</button>
+      </div>
+
+      <div class="food-grid" id="foodGrid">
+        <article class="food-card" data-cat="signature">
+          <div>
+            <div class="food-cat">海胆招牌 · 人气必吃</div>
+            <h3>喜鼎海胆水饺</h3>
+            <p class="food-dishes"><strong>必点：</strong>现包海胆水饺、鲜虾粥、海胆豆腐</p>
+            <p class="food-note">星海店顺路 31 号午餐；东港店有 270° 海景窗，顺路 1 号午餐。建议错峰或提前线上取号。</p>
+          </div>
+          <a class="map-btn" href="https://uri.amap.com/search?keyword=喜鼎海胆水饺&city=大连" target="_blank" rel="noopener">高德查最近门店</a>
+        </article>
+
+        <article class="food-card" data-cat="signature">
+          <div>
+            <div class="food-cat">海肠招牌 · 渔港海景</div>
+            <h3>品海楼（渔人码头店）</h3>
+            <p class="food-dishes"><strong>必点：</strong>砂锅海肠捞饭（带焦香锅巴）、蒜蓉粉丝扇贝</p>
+            <p class="food-note">老牌海鲜名店，就在渔人码头旁，31 号看完橘子海日落直接进屋吃热饭超顺路。</p>
+          </div>
+          <a class="map-btn" href="https://uri.amap.com/search?keyword=品海楼老虎滩渔人码头店&city=大连" target="_blank" rel="noopener">导航：品海楼</a>
+        </article>
+
+        <article class="food-card" data-cat="bbq">
+          <div>
+            <div class="food-cat">海鲜烧烤 · 十年老排档</div>
+            <h3>正黄旗海鲜烧烤大排档</h3>
+            <p class="food-dishes"><strong>必点：</strong>厚皮活海肠捞饭、炭烤海胆、辣炒蚬子</p>
+            <p class="food-note">延安路总店市井烟火足，海肠现捞脆弹，适合 30 号晚上落地第一顿暖胃夜宵。</p>
+          </div>
+          <a class="map-btn" href="https://uri.amap.com/search?keyword=正黄旗海鲜烧烤大排档延安路&city=大连" target="_blank" rel="noopener">导航：正黄旗</a>
+        </article>
+
+        <article class="food-card" data-cat="classic">
+          <div>
+            <div class="food-cat">地道老菜 · 1992 老字号</div>
+            <h3>天天渔港（延安路创始店）</h3>
+            <p class="food-dishes"><strong>必点：</strong>海胆五吃、老式海肠捞饭、家焖杂拌鱼</p>
+            <p class="food-note">明档现选海鲜、出品极稳，适合想吃一顿精致体面跨年大餐的时候选。</p>
+          </div>
+          <a class="map-btn" href="https://uri.amap.com/search?keyword=天天渔港延安路&city=大连" target="_blank" rel="noopener">导航：天天渔港</a>
+        </article>
+
+        <article class="food-card" data-cat="classic">
+          <div>
+            <div class="food-cat">社区渔家菜 · 高性价比</div>
+            <h3>日月昇渔家菜 / 旅大印象</h3>
+            <p class="food-dishes"><strong>必点：</strong>三鲜焖子、鲍鱼红烧肉、老式锅包肉、咸鱼饼子</p>
+            <p class="food-note">明码标价分量实在，本地人扎堆的宝藏馆子，2 号逛完东关街吃刚刚好。</p>
+          </div>
+          <a class="map-btn" href="https://uri.amap.com/search?keyword=日月昇渔家菜大连&city=大连" target="_blank" rel="noopener">导航：日月昇</a>
+        </article>
+
+        <article class="food-card" data-cat="bbq">
+          <div>
+            <div class="food-cat">深夜江湖 · 烤串鲜啤</div>
+            <h3>金碧辉煌海鲜烧烤啤酒厂</h3>
+            <p class="food-dishes"><strong>必点：</strong>蒜蓉烤海胆、大油边、大连海鲜麻辣烫、鲜啤</p>
+            <p class="food-note">营业至深夜，氛围热烈，跨年散场或落地晚想大口撸串喝鲜啤的首选地标。</p>
+          </div>
+          <a class="map-btn" href="https://uri.amap.com/search?keyword=金碧辉煌海鲜烧烤啤酒厂&city=大连" target="_blank" rel="noopener">导航：金碧辉煌</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- ==================== PREP & PITFALLS ==================== -->
+    <section class="section" id="prep">
+      <div class="section-header">
+        <div>
+          <p class="section-eyebrow">CHECKLIST &amp; SURVIVAL TIPS</p>
+          <h2 class="section-title">行前可勾选清单 &amp; 冬日避坑铁律</h2>
+          <p class="section-desc">勾选进度自动保存在本机浏览器，打包行李和出发前对照打钩即可。</p>
+        </div>
+      </div>
+
+      <div class="split-grid">
+        <div class="panel-card">
+          <h3>行前与打包清单</h3>
+          <div class="progress-row">
+            <span>准备进度</span>
+            <strong id="progressText">0 / 10 已完成</strong>
+          </div>
+          <div class="progress-track">
+            <div class="progress-fill" id="progressFill"></div>
+          </div>
+
+          <div class="check-group-title">一、出发前必办</div>
+          <div class="check-list">
+            <label class="check-item"><input type="checkbox" data-id="hotel" /><span>预订地铁 2 号线（中山/友好/港湾广场）可免费取消酒店</span></label>
+            <label class="check-item"><input type="checkbox" data-id="ny-news" /><span>12 月中旬刷「大连本地宝」，最终敲定跨年夜焰火主场</span></label>
+            <label class="check-item"><input type="checkbox" data-id="museum" /><span>若去大连自然博物馆，提前在官方公众号免费预约</span></label>
+            <label class="check-item"><input type="checkbox" data-id="bath-ticket" /><span>提前线上囤好洗浴中心“门票 + 搓澡”优惠套餐</span></label>
+          </div>
+
+          <div class="check-group-title">二、冬日防风与随身装备</div>
+          <div class="check-list">
+            <label class="check-item"><input type="checkbox" data-id="coat" /><span>防风长羽绒服 + 保暖内层（比单纯厚大衣抗海风得多）</span></label>
+            <label class="check-item"><input type="checkbox" data-id="hat" /><span>护耳毛线帽 + 围巾 + 触屏保暖手套（海边必备）</span></label>
+            <label class="check-item"><input type="checkbox" data-id="shoes" /><span>防滑鞋（冬日海边木栈道与礁石容易结霜打滑）</span></label>
+            <label class="check-item"><input type="checkbox" data-id="warmer" /><span>暖宝宝贴（跨年夜贴身上 + 贴手机背面防低温关机）</span></label>
+            <label class="check-item"><input type="checkbox" data-id="swim" /><span>泳衣一套（如计划去蔷萝花潭室外真温泉泡池）</span></label>
+            <label class="check-item"><input type="checkbox" data-id="meds" /><span>肠胃药 / 健胃消食片（吃海鲜备着安心）</span></label>
+          </div>
+        </div>
+
+        <div class="panel-card">
+          <h3>冬季大连 5 条避坑铁律</h3>
+          <div class="pitfall-list">
+            <div class="pitfall-item">
+              <h4>1. 千万别被“零下几度”骗了，海风才是 Boss</h4>
+              <p>预报 -5℃~3℃ 看似比哈尔滨暖和，但海边 5 级北风一吹体感直降 5℃+，手脚瞬间冻麻。穿搭铁律是<strong>防风外壳 + 分层保暖</strong>，帽子手套一个不能少。</p>
+            </div>
+            <div class="pitfall-item">
+              <h4>2. 认清冬季停运项目，不走冤枉路</h4>
+              <p><strong>发现王国冬季闭园</strong>、<strong>东港音乐喷泉冬季停喷</strong>（但 19:30/20:30 有灯光秀）、<strong>东方水城贡多拉停航</strong>、201 复古木电车没暖气别坐太久。</p>
+            </div>
+            <div class="pitfall-item">
+              <h4>3. 16:30 是户外拍照生死线</h4>
+              <p>12 月底大连下午四点半天就全黑了。所有海边、大桥、彩色房子务必排在 <strong>10:00–16:30</strong>，天一黑立刻转入暖气室内吃喝或泡汤。</p>
+            </div>
+            <div class="pitfall-item">
+              <h4>4. 市区没共享单车，别碰黑车和低价一日游</h4>
+              <p>大连坡路多且风大，市区无共享单车也别租电动车，全程<strong>地铁 + 网约车</strong>最舒服；车站机场远离拉客黑车。</p>
+            </div>
+            <div class="pitfall-item">
+              <h4>5. 吃海鲜防刺客 &amp; 护肠胃</h4>
+              <p>点标“时价”的海鲜先问清是<strong>按斤还是按位</strong>；海鲜偏寒，吹完冷海风别生腌猛配冰啤酒，吃点热乎海鲜焖子、鲜虾粥和老菜最舒服。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      大连跨年 4 晚 4 天行程手册 · 2026.12.30 — 2027.01.03 · 祝你们看到橘子海、跨年烟花与热气腾腾的 2027 ✨
+    </div>
+  </footer>
+
+  <!-- Mobile floating bottom nav -->
+  <nav class="mobile-bar" aria-label="移动端快捷导航">
+    <a href="#overview" class="active">总览</a>
+    <a href="#itinerary">日程</a>
+    <a href="#fireworks">烟花</a>
+    <a href="#bathhouse">洗浴</a>
+    <a href="#food">美食</a>
+    <a href="#prep">清单</a>
+  </nav>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="./app.js"></script>
+</body>
+</html>
