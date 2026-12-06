@@ -745,146 +745,208 @@
     <section class="section" id="food">
       <div class="section-header">
         <div>
-          <p class="section-eyebrow">LOCAL INSIDER FOOD RADAR</p>
-          <h2 class="section-title">大连必吃美食雷达（含本地人私藏清单）</h2>
-          <p class="section-desc">收录大连朋友亲测推荐的蒸海鲜、烧烤、老炒菜、菜市现开海胆与童年小吃，每家支持高德一键导航。</p>
+          <p class="section-eyebrow">LOCAL INSIDER FOOD RANKING</p>
+          <h2 class="section-title">大连地道美食排行（T0 → T3 梯队榜）</h2>
+          <p class="section-desc">按「地道程度 + 好吃口碑 + 不踩雷」从高到低排序，盯着 T0 + T1 吃、顺路塞进 T2 小吃即可。</p>
         </div>
       </div>
 
-      <div class="alert-banner" style="margin-top:0; margin-bottom:18px;">
+      <div class="alert-banner" style="margin-top:0; margin-bottom:16px;">
         <strong>本地人吃海肠 &amp; 海胆秘籍：</strong>
-        ① 网红“海肠捞饭”其实没那么必冲，<strong>最推荐吃法是海肠火锅</strong>——活海肠处理好后<strong>套在筷子上进锅烫几秒就吃</strong>（千万别用筷子夹，太滑掉锅里多烫几秒就老得咬不动了！）；
-        ② <strong>海胆刺身一定要吃</strong>，直接去马栏子农贸市场让摊主现开拿着吃；
-        ③ 开发区的<strong>鱼卤面</strong>口碑也不错，但离市区较远不顺路，不必专程跑一趟。
+        ① 网红“海肠捞饭”不必强求，<strong>灵魂吃法是活海肠火锅</strong>——套在筷子上进锅烫几秒就吃（别用筷子夹，滑进锅多烫几秒就咬不动）；
+        ② <strong>马栏子农贸市场现开海胆</strong>务必挑刺会动的活海胆，用干净矿泉水/盐水冲掉黑色内脏（寄生虫极低但要防卫生拉肚子；肠胃弱直接吃熟海胆同样鲜甜）；
+        ③ 开发区<strong>鱼卤面</strong>好吃但太远不顺路，不必专程跑；<strong>小郭私房菜</strong>游客溢价高，这趟直接略过。
+      </div>
+
+      <div class="meal-combo">
+        <div class="meal-combo-title">4 天最强不重样吃法参考（直接照抄）</div>
+        <div class="meal-combo-grid">
+          <div class="meal-combo-item">
+            <strong>12/31 跨年</strong>
+            午：海味当家（星海蒸海鲜）<br />晚：品海楼 或 君霖私房菜
+          </div>
+          <div class="meal-combo-item">
+            <strong>01/01 元旦</strong>
+            午：喜鼎（东港海景）<br />加餐：水仙拉面｜晚：老道烧烤
+          </div>
+          <div class="meal-combo-item">
+            <strong>01/02 解乏日</strong>
+            午：6886总店 或 日丰园+老姬焖子<br />晚：洗浴水果 / 活海肠火锅
+          </div>
+          <div class="meal-combo-item">
+            <strong>01/03 返程</strong>
+            早：马栏子市场现开活海胆<br />午：补吃水仙拉面 / 老姬焖子
+          </div>
+        </div>
       </div>
 
       <div class="food-filters" id="foodFilters">
-        <button class="filter-chip active" data-cat="all" type="button">全部推荐 (12)</button>
-        <button class="filter-chip" data-cat="seafood" type="button">蒸海鲜 / 饺子 / 海胆 (5)</button>
-        <button class="filter-chip" data-cat="classic" type="button">老菜 &amp; 私房菜 (3)</button>
-        <button class="filter-chip" data-cat="bbq" type="button">海鲜烧烤 (2)</button>
-        <button class="filter-chip" data-cat="snack" type="button">地道小吃 (2)</button>
+        <button class="filter-chip active" data-cat="all" type="button">全部榜单 (12)</button>
+        <button class="filter-chip" data-cat="t0" type="button">T0 必吃封神 (4)</button>
+        <button class="filter-chip" data-cat="t1" type="button">T1 高水准王牌 (4)</button>
+        <button class="filter-chip" data-cat="t2" type="button">T2 童年小吃 (2)</button>
+        <button class="filter-chip" data-cat="t3" type="button">T3 替补备选 (2)</button>
       </div>
 
       <div class="food-grid" id="foodGrid">
-        <article class="food-card" data-cat="seafood">
+        <!-- T0 -->
+        <article class="food-card tier-t0" data-cat="t0">
           <div>
-            <div class="food-cat">本地人私藏 · 蒸海鲜</div>
-            <h3>海味当家（蒸锅海鲜）</h3>
-            <p class="food-dishes"><strong>必点：</strong>原汁蒸汽活海鲜、现蒸贝类与海鱼、海鲜锅底粥</p>
-            <p class="food-note">爱吃原汁原味蒸海鲜认准这家！星海广场店（31 号顺路）和民主广场店（近中山/东港）都很方便。</p>
-          </div>
-          <a class="map-btn" href="https://uri.amap.com/search?keyword=海味当家大连&city=大连" target="_blank" rel="noopener">高德查最近门店</a>
-        </article>
-
-        <article class="food-card" data-cat="seafood">
-          <div>
-            <div class="food-cat">本地人私藏 · 现开海胆刺身</div>
-            <h3>马栏子农贸市场</h3>
-            <p class="food-dishes"><strong>必吃：</strong>活海胆现场处理直接拿着吃，顺便买干货海鲜</p>
-            <p class="food-note">地铁 2 号线「马栏广场站」直达！随便找家卖活海胆的让老板现开现洗，比饭店新鲜实惠太多。</p>
-          </div>
-          <a class="map-btn" href="https://uri.amap.com/search?keyword=大连马栏子农贸市场&city=大连" target="_blank" rel="noopener">导航：马栏子农贸市场</a>
-        </article>
-
-        <article class="food-card" data-cat="seafood">
-          <div>
-            <div class="food-cat">本地人私藏 · 海肠水饺</div>
-            <h3>小平岛·日丰园</h3>
-            <p class="food-dishes"><strong>必点：</strong>招牌海肠水饺、地道小海鲜</p>
-            <p class="food-note">大连海肠饺子口碑老店！位置在偏西的高新小平岛，2 号上午去圣亚/自然博物馆后可顺路打车冲。</p>
-          </div>
-          <a class="map-btn" href="https://uri.amap.com/search?keyword=小平岛日丰园海肠饺子&city=大连" target="_blank" rel="noopener">导航：小平岛日丰园</a>
-        </article>
-
-        <article class="food-card" data-cat="seafood">
-          <div>
-            <div class="food-cat">预算高点选 · 精致海胆水饺</div>
-            <h3>喜鼎海胆水饺</h3>
-            <p class="food-dishes"><strong>必点：</strong>现包海胆水饺、鲜虾粥、海胆豆腐</p>
-            <p class="food-note">品质和环境都很稳！星海店顺路 31 号午餐，东港店 270° 海景窗顺路 1 号午餐，建议提前线上取号。</p>
-          </div>
-          <a class="map-btn" href="https://uri.amap.com/search?keyword=喜鼎海胆水饺&city=大连" target="_blank" rel="noopener">高德查最近门店</a>
-        </article>
-
-        <article class="food-card" data-cat="seafood">
-          <div>
-            <div class="food-cat">预算高点选 · 渔港海景</div>
-            <h3>品海楼（渔人码头店）</h3>
-            <p class="food-dishes"><strong>必点：</strong>招牌时令海鲜、蒜蓉粉丝扇贝、砂锅海肠饭</p>
-            <p class="food-note">就在渔人码头旁，环境和出品都在线，31 号看完橘子海日落直接进屋吃热乎大餐最顺路。</p>
-          </div>
-          <a class="map-btn" href="https://uri.amap.com/search?keyword=品海楼老虎滩渔人码头店&city=大连" target="_blank" rel="noopener">导航：品海楼</a>
-        </article>
-
-        <article class="food-card" data-cat="classic">
-          <div>
-            <div class="food-cat">口碑首选 · 二十年老牌私房菜</div>
-            <h3>君霖私房菜（中山店）</h3>
-            <p class="food-dishes"><strong>必点：</strong>苔菜黄花鱼、私家小牛肉、石锅海肠饭、榴莲盒子</p>
-            <p class="food-note">三八广场庭院式环境，大众点评 4.7+、人均约 ¥100，稳且精致。<strong>节假日务必提前电话/线上订座！</strong></p>
-          </div>
-          <a class="map-btn" href="https://uri.amap.com/search?keyword=君霖私房菜中山店&city=大连" target="_blank" rel="noopener">导航：君霖私房菜</a>
-        </article>
-
-        <article class="food-card" data-cat="classic">
-          <div>
-            <div class="food-cat">本地人私藏 · 地道老炒菜</div>
+            <div class="food-top">
+              <span class="tier-badge t0">T0 必吃封神</span>
+              <span class="food-rank">#01 地道炒菜 NO.1</span>
+            </div>
             <h3>6886 大连老菜馆（总店）</h3>
             <p class="food-dishes"><strong>必点：</strong>葱油鸟贝、韭菜炒海肠、炸偏口鱼、传统大连老菜</p>
-            <p class="food-note">西岗区新生街传奇老店，环境热闹接地气但炒菜极地道，真正酒香不怕巷子深的大连老味道。</p>
+            <p class="food-note">西岗区新生街传奇老店，无网红滤镜、火候极佳。环境热闹接地气，论地道好吃排头把交椅。</p>
           </div>
           <a class="map-btn" href="https://uri.amap.com/search?keyword=6886大连老菜馆新生街&city=大连" target="_blank" rel="noopener">导航：6886总店</a>
         </article>
 
-        <article class="food-card" data-cat="classic">
+        <article class="food-card tier-t0" data-cat="t0">
           <div>
-            <div class="food-cat">平价家常 &amp; 老牌酒楼备选</div>
-            <h3>日月昇渔家菜 / 天天渔港</h3>
-            <p class="food-dishes"><strong>必点：</strong>三鲜焖子、石锅海胆豆腐、家焖杂拌鱼</p>
-            <p class="food-note">日月昇平价分量大不宰客（环境较旧）；天天渔港（延安路 1992 老酒楼）明档现选海鲜体面稳妥。</p>
+            <div class="food-top">
+              <span class="tier-badge t0">T0 必吃封神</span>
+              <span class="food-rank">#02 综合体验 NO.1</span>
+            </div>
+            <h3>君霖私房菜（中山店）</h3>
+            <p class="food-dishes"><strong>必点：</strong>苔菜黄花鱼、私家小牛肉、石锅海肠饭、榴莲盒子</p>
+            <p class="food-note">二十年老牌私房菜、大众点评 4.7+，三八广场庭院环境舒服、人均约 ¥100。<strong>节假日务必提前订座！</strong></p>
           </div>
-          <a class="map-btn" href="https://uri.amap.com/search?keyword=日月昇渔家菜大连&city=大连" target="_blank" rel="noopener">高德查日月昇</a>
+          <a class="map-btn" href="https://uri.amap.com/search?keyword=君霖私房菜中山店&city=大连" target="_blank" rel="noopener">导航：君霖私房菜</a>
         </article>
 
-        <article class="food-card" data-cat="bbq">
+        <article class="food-card tier-t0" data-cat="t0">
           <div>
-            <div class="food-cat">本地人私藏 · 海鲜烧烤</div>
+            <div class="food-top">
+              <span class="tier-badge t0">T0 必吃封神</span>
+              <span class="food-rank">#03 海鲜烧烤 NO.1</span>
+            </div>
             <h3>老道海鲜烧烤</h3>
             <p class="food-dishes"><strong>必点：</strong>烤鸟贝、烤海肠、各类炭烤小海鲜</p>
-            <p class="food-note">本地人强推烧烤！东关街店、延安路店、二七广场店都在市区核心，1 号逛完东关街直接冲。</p>
+            <p class="food-note">本地人实名认证烧烤排头兵！东关街、延安路、二七广场都在核心区，1 号逛完东关街直接冲。</p>
           </div>
           <a class="map-btn" href="https://uri.amap.com/search?keyword=老道海鲜烧烤大连&city=大连" target="_blank" rel="noopener">高德查最近门店</a>
         </article>
 
-        <article class="food-card" data-cat="bbq">
+        <article class="food-card tier-t0" data-cat="t0">
           <div>
-            <div class="food-cat">烟火烧烤备选 · 烤串鲜啤</div>
-            <h3>正黄旗 / 金碧辉煌海鲜烧烤</h3>
-            <p class="food-dishes"><strong>必点：</strong>炭烤海胆、大油边、大连海鲜麻辣烫、现酿鲜啤</p>
-            <p class="food-note">延安路老牌排档与深夜鲜啤烧烤地标，如果老道排队或晚上想撸串喝鲜啤，这两家随时可替补。</p>
+            <div class="food-top">
+              <span class="tier-badge t0">T0 必吃封神</span>
+              <span class="food-rank">#04 本地灵魂吃法</span>
+            </div>
+            <h3>马栏子农贸市场现开海胆 &amp; 活海肠火锅</h3>
+            <p class="food-dishes"><strong>必试：</strong>市场现开活海胆刺身；火锅活海肠套筷子烫几秒</p>
+            <p class="food-note">地铁 2 号线「马栏广场站」直达！挑活海胆用干净水冲着吃（肠胃弱改吃熟海胆）；活海肠涮锅甩捞饭几条街。</p>
           </div>
-          <a class="map-btn" href="https://uri.amap.com/search?keyword=金碧辉煌海鲜烧烤啤酒厂&city=大连" target="_blank" rel="noopener">导航：金碧辉煌</a>
+          <a class="map-btn" href="https://uri.amap.com/search?keyword=大连马栏子农贸市场&city=大连" target="_blank" rel="noopener">导航：马栏子农贸市场</a>
         </article>
 
-        <article class="food-card" data-cat="snack">
+        <!-- T1 -->
+        <article class="food-card" data-cat="t1">
           <div>
-            <div class="food-cat">本地人从小吃到大 · 焖子</div>
+            <div class="food-top">
+              <span class="tier-badge t1">T1 高水准王牌</span>
+              <span class="food-rank">#05 原汁海鲜 NO.1</span>
+            </div>
+            <h3>海味当家（蒸锅海鲜）</h3>
+            <p class="food-dishes"><strong>必点：</strong>原汁蒸汽活海鲜、现蒸贝类与海鱼、锅底海鲜粥</p>
+            <p class="food-note">最能吃出大连海鲜本味！星海广场店（31 号顺路）和民主广场店都很方便，冬天喝锅底粥巨暖和。</p>
+          </div>
+          <a class="map-btn" href="https://uri.amap.com/search?keyword=海味当家大连&city=大连" target="_blank" rel="noopener">高德查最近门店</a>
+        </article>
+
+        <article class="food-card" data-cat="t1">
+          <div>
+            <div class="food-top">
+              <span class="tier-badge t1">T1 高水准王牌</span>
+              <span class="food-rank">#06 精致主食 NO.1</span>
+            </div>
+            <h3>喜鼎海胆水饺</h3>
+            <p class="food-dishes"><strong>必点：</strong>现包海胆水饺、鲜虾粥、海胆豆腐</p>
+            <p class="food-note">价格偏高但出品极稳，不吃生海胆也能吃到爆汁鲜甜；东港店 270° 海景窗 1 号顺路，建议提前取号。</p>
+          </div>
+          <a class="map-btn" href="https://uri.amap.com/search?keyword=喜鼎海胆水饺&city=大连" target="_blank" rel="noopener">高德查最近门店</a>
+        </article>
+
+        <article class="food-card" data-cat="t1">
+          <div>
+            <div class="food-top">
+              <span class="tier-badge t1">T1 高水准王牌</span>
+              <span class="food-rank">#07 饺子老字号</span>
+            </div>
+            <h3>小平岛·日丰园（海肠饺子）</h3>
+            <p class="food-dishes"><strong>必点：</strong>招牌海肠水饺、地道本地小海鲜</p>
+            <p class="food-note">大连海肠饺子口碑老店！在偏西的高新小平岛，2 号上午去圣亚/自然博物馆后顺路打车冲最划算。</p>
+          </div>
+          <a class="map-btn" href="https://uri.amap.com/search?keyword=小平岛日丰园海肠饺子&city=大连" target="_blank" rel="noopener">导航：小平岛日丰园</a>
+        </article>
+
+        <article class="food-card" data-cat="t1">
+          <div>
+            <div class="food-top">
+              <span class="tier-badge t1">T1 高水准王牌</span>
+              <span class="food-rank">#08 海景正餐最稳</span>
+            </div>
+            <h3>品海楼（渔人码头店）</h3>
+            <p class="food-dishes"><strong>必点：</strong>时令海鲜大菜、蒜蓉粉丝扇贝、砂锅海肠饭</p>
+            <p class="food-note">预算高点吃大酒楼品质首选！就在渔人码头旁，31 号看完橘子海日落直接进屋吃热乎跨年餐最省事。</p>
+          </div>
+          <a class="map-btn" href="https://uri.amap.com/search?keyword=品海楼老虎滩渔人码头店&city=大连" target="_blank" rel="noopener">导航：品海楼</a>
+        </article>
+
+        <!-- T2 -->
+        <article class="food-card" data-cat="t2">
+          <div>
+            <div class="food-top">
+              <span class="tier-badge t2">T2 童年小吃</span>
+              <span class="food-rank">#09 地道焖子</span>
+            </div>
             <h3>老姬焖子（中央大道外）</h3>
-            <p class="food-dishes"><strong>必点：</strong>传统煎焖子 / 三鲜焖子（外焦里糯裹满麻酱蒜汁）</p>
-            <p class="food-note">位于西安路中央大道外（地铁 2 号线西安路站），大连人从小吃到大的地道街头焖子味儿。</p>
+            <p class="food-dishes"><strong>必点：</strong>传统煎焖子 / 三鲜焖子（外焦里糯裹麻酱蒜汁）</p>
+            <p class="food-note">西安路中央大道外（地铁 2 号线西安路站），大连人从小吃到大的地道街头焖子，不占正餐肚子顺路炫。</p>
           </div>
           <a class="map-btn" href="https://uri.amap.com/search?keyword=老姬焖子西安路&city=大连" target="_blank" rel="noopener">导航：老姬焖子</a>
         </article>
 
-        <article class="food-card" data-cat="snack">
+        <article class="food-card" data-cat="t2">
           <div>
-            <div class="food-cat">本地人从小吃到大 · 拉面</div>
+            <div class="food-top">
+              <span class="tier-badge t2">T2 童年小吃</span>
+              <span class="food-rank">#10 热汤拉面</span>
+            </div>
             <h3>水仙拉面（水仙街总店）</h3>
-            <p class="food-dishes"><strong>必点：</strong>老式牛肉拉面、卤蛋、拌小菜</p>
-            <p class="food-note">西岗区水仙街 16-1 号（近人民广场/东关街），热汤拉面冬天嗦一碗巨暖和，是大连人的童年回忆。</p>
+            <p class="food-dishes"><strong>必点：</strong>老式牛肉拉面、卤蛋、爽口拌小菜</p>
+            <p class="food-note">西岗区水仙街 16-1 号（人民广场/东关街旁），大冬天逛完老街嗦一碗老式热汤拉面巨舒服。</p>
           </div>
           <a class="map-btn" href="https://uri.amap.com/search?keyword=水仙拉面水仙街&city=大连" target="_blank" rel="noopener">导航：水仙拉面</a>
+        </article>
+
+        <!-- T3 -->
+        <article class="food-card" data-cat="t3">
+          <div>
+            <div class="food-top">
+              <span class="tier-badge t3">T3 替补备选</span>
+              <span class="food-rank">#11 烧烤替补</span>
+            </div>
+            <h3>正黄旗 / 金碧辉煌海鲜烧烤</h3>
+            <p class="food-dishes"><strong>必点：</strong>炭烤海胆、大油边、大连海鲜麻辣烫、现酿鲜啤</p>
+            <p class="food-note">如果老道排队太长，或者晚上跨年散场想大口撸串喝鲜啤，拿这两家替补稳妥不踩雷。</p>
+          </div>
+          <a class="map-btn" href="https://uri.amap.com/search?keyword=金碧辉煌海鲜烧烤啤酒厂&city=大连" target="_blank" rel="noopener">导航：金碧辉煌</a>
+        </article>
+
+        <article class="food-card" data-cat="t3">
+          <div>
+            <div class="food-top">
+              <span class="tier-badge t3">T3 替补备选</span>
+              <span class="food-rank">#12 老菜替补</span>
+            </div>
+            <h3>天天渔港 / 日月昇（备选）</h3>
+            <p class="food-dishes"><strong>定位：</strong>天天渔港偏商务老酒楼；日月昇偏平价管饱</p>
+            <p class="food-note">均不宰客，但有前面的 6886 总店和君霖私房菜在，时间紧可直接跳过（网红小郭私房菜也建议跳过）。</p>
+          </div>
+          <a class="map-btn" href="https://uri.amap.com/search?keyword=天天渔港延安路&city=大连" target="_blank" rel="noopener">导航：天天渔港</a>
         </article>
       </div>
     </section>

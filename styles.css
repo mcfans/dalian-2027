@@ -928,10 +928,100 @@ button {
   display: none;
 }
 
-.food-cat {
+.food-card.tier-t0 {
+  border: 1.5px solid rgba(226, 99, 52, 0.45);
+  background: linear-gradient(to bottom, #fffaf5, #ffffff 42%);
+}
+
+.food-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.tier-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-family: var(--font-mono);
   font-size: 11.5px;
-  font-weight: 600;
+  font-weight: 700;
+  padding: 3px 9px;
+  border-radius: 999px;
+  letter-spacing: 0.02em;
+}
+
+.tier-badge.t0 {
+  background: var(--sunset);
+  color: #fff;
+}
+
+.tier-badge.t1 {
+  background: var(--sea-deep);
+  color: var(--gold);
+}
+
+.tier-badge.t2 {
+  background: #fdf0db;
+  color: #8c5311;
+}
+
+.tier-badge.t3 {
+  background: #edf2f7;
+  color: #526375;
+}
+
+.food-rank {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--ink-faint);
+}
+
+.meal-combo {
+  margin-bottom: 18px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 16px 18px;
+  box-shadow: var(--shadow-sm);
+}
+
+.meal-combo-title {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--sea-deep);
+  margin: 0 0 10px;
+}
+
+.meal-combo-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+.meal-combo-item {
+  background: var(--paper);
+  border-radius: 10px;
+  padding: 10px 12px;
+  font-size: 12.8px;
+  color: var(--ink-muted);
+}
+
+.meal-combo-item strong {
+  display: block;
   color: var(--sunset);
+  font-family: var(--font-mono);
+  font-size: 12px;
+  margin-bottom: 3px;
+}
+
+.food-cat {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--sea-slate);
   margin-bottom: 4px;
 }
 
@@ -1146,7 +1236,8 @@ button {
   }
 
   .overview-grid,
-  .clock-slots {
+  .clock-slots,
+  .meal-combo-grid {
     grid-template-columns: repeat(2, 1fr);
   }
 
@@ -1163,6 +1254,7 @@ button {
 
   .overview-grid,
   .clock-slots,
+  .meal-combo-grid,
   .card-grid-3,
   .food-grid {
     grid-template-columns: 1fr;
